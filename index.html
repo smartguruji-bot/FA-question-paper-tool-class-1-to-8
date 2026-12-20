@@ -4,158 +4,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>इयत्तानिहाय FA प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+<title>इयत्ता 2री ते 8वी FA प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
 
 <style>
-#sgFA2026Main {
-  font-family: 'Noto Sans Devanagari', Arial, sans-serif;
-  max-width: 850px;
-  margin: 20px auto;
-  padding: 18px;
-  background: linear-gradient(135deg,#f0f9ff,#fff7ed);
+/* SmartGuruji FA Generator - Unique CSS */
+
+#sgfa26-main {
+  font-family: Arial, "Noto Sans Devanagari", sans-serif;
+  max-width: 950px;
+  margin: 15px auto;
+  padding: 15px;
+  background: #f4f7ff;
   border-radius: 18px;
-  box-sizing: border-box;
-  color: #243247;
-}
-
-#sgFA2026Main * {
+  color: #263238;
   box-sizing: border-box;
 }
 
-#sgFA2026Main .sgFA26Header {
+#sgfa26-main * {
+  box-sizing: border-box;
+}
+
+#sgfa26-header {
+  background: linear-gradient(135deg,#123c8c,#6a35b5);
+  color: white;
   text-align: center;
-  background: linear-gradient(120deg,#073b75,#1769aa);
-  color: #fff;
-  padding: 23px 12px;
-  border-radius: 14px;
-  margin-bottom: 20px;
+  padding: 25px 12px;
+  border-radius: 15px;
+  margin-bottom: 18px;
 }
 
-#sgFA2026Main .sgFA26Header h2 {
-  font-size: 23px;
+#sgfa26-header h2 {
   margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 1.5;
 }
 
-#sgFA2026Main .sgFA26Header p {
-  margin: 0;
+#sgfa26-header p {
+  margin: 5px 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.sgfa26-tag {
+  display: inline-block;
+  background: #ffdf50;
+  color: #292929;
+  padding: 7px 15px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.sgfa26-intro {
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #253c75;
+  margin: 20px 0;
+}
+
+.sgfa26-class-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 15px;
+  border: 1px solid #dce5f7;
+  box-shadow: 0 3px 12px rgba(0,0,0,.06);
+}
+
+.sgfa26-class-title {
+  font-size: 19px;
+  font-weight: bold;
+  color: #263c80;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.sgfa26-class-icon {
+  background: #e9edff;
+  padding: 8px;
+  border-radius: 9px;
+}
+
+.sgfa26-select {
+  width: 100%;
+  padding: 13px 12px;
+  border: 2px solid #a9bde9;
+  border-radius: 9px;
+  background: #f8faff;
+  color: #202d55;
+  font-size: 15px;
+  font-weight: bold;
+  outline: none;
+  cursor: pointer;
+}
+
+.sgfa26-select:focus {
+  border-color: #673ab7;
+}
+
+.sgfa26-open-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+  padding: 12px;
+  background: linear-gradient(90deg,#1769aa,#2450a4);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.sgfa26-open-btn:hover {
+  background: linear-gradient(90deg,#0d4780,#512da8);
+  transform: translateY(-2px);
+}
+
+.sgfa26-note {
+  background: #fff8df;
+  border-left: 5px solid #f3b400;
+  padding: 13px;
+  border-radius: 8px;
   font-size: 14px;
   line-height: 1.7;
+  margin-top: 18px;
 }
 
-#sgFA2026Main .sgFA26Intro {
+#sgfa26-footer {
   text-align: center;
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 15px 0 20px;
-}
-
-#sgFA2026Main .sgFA26ClassCard {
-  background: #fff;
-  border: 1px solid #dce7f2;
-  border-radius: 13px;
-  padding: 15px;
-  margin-bottom: 14px;
-  box-shadow: 0 3px 10px rgba(0,0,0,.06);
-}
-
-#sgFA2026Main .sgFA26ClassTitle {
-  font-size: 19px;
-  font-weight: 700;
-  color: #124b86;
-  margin-bottom: 12px;
-}
-
-#sgFA2026Main .sgFA26Toggle {
-  width: 100%;
-  border: none;
-  border-radius: 9px;
-  padding: 13px 15px;
+  background: #172c59;
   color: white;
-  font-size: 16px;
-  font-weight: 700;
-  cursor: pointer;
-  text-align: center;
-  transition: .2s;
-  font-family: inherit;
+  padding: 18px 10px;
+  border-radius: 12px;
+  margin-top: 20px;
+  line-height: 1.8;
 }
 
-#sgFA2026Main .sgFA26Toggle:hover {
-  filter: brightness(.92);
-  transform: translateY(-1px);
+#sgfa26-footer a {
+  color: #ffdf58;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-#sgFA2026Main .sgFA26Toggle:focus-visible,
-#sgFA2026Main .sgFA26Subject:focus-visible {
-  outline: 3px solid #ffb703;
-  outline-offset: 3px;
-}
-
-#sgFA2026Main .sgFA26Blue {background:#1565c0;}
-#sgFA2026Main .sgFA26Green {background:#16834a;}
-#sgFA2026Main .sgFA26Orange {background:#e87516;}
-#sgFA2026Main .sgFA26Purple {background:#7542a6;}
-#sgFA2026Main .sgFA26Teal {background:#087e8b;}
-#sgFA2026Main .sgFA26Red {background:#c0392b;}
-#sgFA2026Main .sgFA26Navy {background:#344b73;}
-
-#sgFA2026Main .sgFA26Dropdown {
+.sgfa26-hidden {
   display: none;
-  padding: 12px 5px 2px;
-}
-
-#sgFA2026Main .sgFA26Dropdown.sgFA26Open {
-  display: block;
-  animation: sgFA26Fade .25s ease;
-}
-
-@keyframes sgFA26Fade {
-  from {opacity:0; transform:translateY(-5px);}
-  to {opacity:1; transform:translateY(0);}
-}
-
-#sgFA2026Main .sgFA26Subject {
-  display: block;
-  text-decoration: none;
-  background: #f1f6fc;
-  color: #173d63;
-  border-left: 4px solid #2485d0;
-  padding: 12px;
-  margin: 8px 0;
-  border-radius: 7px;
-  font-size: 15px;
-  font-weight: 600;
-  transition: .2s;
-}
-
-#sgFA2026Main .sgFA26Subject:hover {
-  background: #dceeff;
-  padding-left: 18px;
-}
-
-#sgFA2026Main .sgFA26Footer {
-  text-align: center;
-  padding: 16px 8px 5px;
-  font-size: 13px;
-  color: #555;
-}
-
-#sgFA2026Main .sgFA26Footer a {
-  color: #075eb1;
-  font-weight: 700;
-  text-decoration: none;
 }
 
 @media(max-width:480px) {
-  #sgFA2026Main {
-    padding: 10px;
-    margin: 10px auto;
+  #sgfa26-header h2 {
+    font-size: 20px;
   }
-  #sgFA2026Main .sgFA26Header h2 {
-    font-size: 19px;
+  .sgfa26-class-title {
+    font-size: 17px;
   }
-  #sgFA2026Main .sgFA26Toggle {
-    font-size: 14px;
-    padding: 13px 8px;
+  #sgfa26-main {
+    padding: 9px;
   }
 }
 </style>
@@ -163,154 +174,203 @@
 
 <body>
 
-<div id="sgFA2026Main">
+<div id="sgfa26-main">
 
-  <div class="sgFA26Header">
-    <h2>📚 इयत्तानिहाय FA / LBA प्रश्नपत्रिका जनरेटर</h2>
-    <p>SmartGuruji.in | शिक्षकांसाठी उपयुक्त डिजिटल शैक्षणिक साधने</p>
+  <div id="sgfa26-header">
+    <h2>📚 SmartGuruji शैक्षणिक टूल्स</h2>
+    <p>इयत्ता 2री ते 8वी – LBA / FA प्रश्नपत्रिका जनरेटर</p>
+    <p>शिक्षक मित्रांसाठी उपयुक्त डिजिटल शैक्षणिक साधने!</p>
+    <span class="sgfa26-tag">FA 1, 2, 3, 4 | LBA Question Papers</span>
   </div>
 
-  <div class="sgFA26Intro">
-    🎯 <b>इयत्ता 2 री ते 8 वी</b><br>
-    आपल्या इयत्तेचे बटण निवडा आणि विषयानुसार प्रश्नपत्रिका जनरेटर वापरा.
-    <br>✍️ काही सेकंदांत प्रश्नपत्रिका तयार करा!
+  <div class="sgfa26-intro">
+    🎯 इयत्ता निवडा आणि विषयानुसार प्रश्नपत्रिका जनरेटर सुरू करा.
   </div>
 
-  <!-- इयत्ता 2 री -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🟠 इयत्ता 2 री</div>
-    <button class="sgFA26Toggle sgFA26Orange" onclick="sgFA26ToggleMenu('sgFA26Menu2',this)" aria-expanded="false">
-      इयत्ता 2री FA 1,2,3,4 Question Paper Tool ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu2">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-2-marathi-lba-fa-question-papers.html" target="_blank" rel="noopener">🟠 मराठी (प्रथम भाषा)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-2-evs-lba-fa-question-papers.html" target="_blank" rel="noopener">🟢 परिसर अभ्यास (EVS)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-2-maths-lba-fa-question-papers.html" target="_blank" rel="noopener">🔵 गणित</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-2-english-sl-lba-fa-question-papers.html" target="_blank" rel="noopener">🟣 इंग्रजी (द्वितीय भाषा)</a>
-    </div>
+  <div id="sgfa26-classes"></div>
+
+  <div class="sgfa26-note">
+    💡 <b>सूचना:</b> खालील ड्रॉपडाउनमधून इयत्ता आणि विषय निवडा.
+    त्यानंतर प्रश्नपत्रिका जनरेटर सुरू करण्यासाठी
+    <b>प्रश्नपत्रिका तयार करा</b> या बटणावर क्लिक करा.
   </div>
 
-  <!-- इयत्ता 3 री -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🟢 इयत्ता 3 री</div>
-    <button class="sgFA26Toggle sgFA26Green" onclick="sgFA26ToggleMenu('sgFA26Menu3',this)" aria-expanded="false">
-      इयत्ता 3री FA / LBA प्रश्नपत्रिका ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu3">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-3-marathi-lba-model-question-papers.html" target="_blank" rel="noopener">🟠 मराठी</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-3-evs-fa-question-papers.html" target="_blank" rel="noopener">🟢 परिसर अभ्यास (EVS)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-3-maths-lba-fa-question-paper.html" target="_blank" rel="noopener">🔵 गणित</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-3-lba-fa-question-papers.html" target="_blank" rel="noopener">🟣 इंग्रजी (SL)</a>
-    </div>
-  </div>
-
-  <!-- इयत्ता 4 थी -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🔵 इयत्ता 4 थी</div>
-    <button class="sgFA26Toggle sgFA26Blue" onclick="sgFA26ToggleMenu('sgFA26Menu4',this)" aria-expanded="false">
-      इयत्ता 4थी FA / LBA प्रश्नपत्रिका ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu4">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-4-marathi-lba-question-paper.html" target="_blank" rel="noopener">🟠 मराठी</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/12/class-4-english-second-language-lba-fa-question-paper-generator.html" target="_blank" rel="noopener">🟣 इंग्रजी (द्वितीय भाषा)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-4-evs-formative-assessment-question-paper.html" target="_blank" rel="noopener">🟢 परिसर अभ्यास (EVS)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-4-maths-lba-fa-question-papers.html" target="_blank" rel="noopener">🔵 गणित</a>
-    </div>
-  </div>
-
-  <!-- इयत्ता 5 वी -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🟣 इयत्ता 5 वी</div>
-    <button class="sgFA26Toggle sgFA26Purple" onclick="sgFA26ToggleMenu('sgFA26Menu5',this)" aria-expanded="false">
-      इयत्ता 5वी FA / LBA प्रश्नपत्रिका ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu5">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-5-marathi-lba-question-paper.html" target="_blank" rel="noopener">🟠 मराठी</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-5-english-second-language-lba-fa-test-generator.html" target="_blank" rel="noopener">🟣 इंग्रजी (द्वितीय भाषा)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-5-maths-lba-question-paper.html" target="_blank" rel="noopener">🔵 गणित</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/lba-question-paper-generator-5th-evs.html" target="_blank" rel="noopener">🟢 परिसर अभ्यास (EVS)</a>
-    </div>
-  </div>
-
-  <!-- इयत्ता 6 वी -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🟡 इयत्ता 6 वी</div>
-    <button class="sgFA26Toggle sgFA26Teal" onclick="sgFA26ToggleMenu('sgFA26Menu6',this)" aria-expanded="false">
-      इयत्ता 6वी FA / LBA प्रश्नपत्रिका ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu6">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-6-lba-question-apaper-generator.html" target="_blank" rel="noopener">🟠 मराठी</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/12/class-6-english-third-language-lba-fa-question-paper-generator.html" target="_blank" rel="noopener">🟣 इंग्रजी (तृतीय भाषा)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/11/6th-maths-prakash-part-2-lba-20-marks-question-paper-generator-2026-27-marathi.html" target="_blank" rel="noopener">🔵 गणित प्रकाश भाग-2</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-6-science-lba-formative-assessment-question-paper.html" target="_blank" rel="noopener">🟢 विज्ञान</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/09/class-6-ss-lba-question-paper.html" target="_blank" rel="noopener">🟤 समाज विज्ञान</a>
-    </div>
-  </div>
-
-  <!-- इयत्ता 7 वी -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🟠 इयत्ता 7 वी</div>
-    <button class="sgFA26Toggle sgFA26Red" onclick="sgFA26ToggleMenu('sgFA26Menu7',this)" aria-expanded="false">
-      इयत्ता 7वी FA / LBA प्रश्नपत्रिका ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu7">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-7-marathi-lba-question-papers.html" target="_blank" rel="noopener">🟠 मराठी</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-7-science-lba-formative-assessment-questions-paper.html" target="_blank" rel="noopener">🟢 विज्ञान</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-7-maths-lba-question-paper.html" target="_blank" rel="noopener">🔵 गणित</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/12/class-7-english-third-language-lba-fa-question-paper-generator.html" target="_blank" rel="noopener">🟣 इंग्रजी (तृतीय भाषा)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/12/class-7-social-science-lba-fa-question-paper-generator-marathi.html" target="_blank" rel="noopener">🟤 समाज विज्ञान</a>
-    </div>
-  </div>
-
-  <!-- इयत्ता 8 वी -->
-  <div class="sgFA26ClassCard">
-    <div class="sgFA26ClassTitle">🔷 इयत्ता 8 वी</div>
-    <button class="sgFA26Toggle sgFA26Navy" onclick="sgFA26ToggleMenu('sgFA26Menu8',this)" aria-expanded="false">
-      इयत्ता 8वी FA / LBA प्रश्नपत्रिका ▼
-    </button>
-    <div class="sgFA26Dropdown" id="sgFA26Menu8">
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-8-marathi-lba-question-paper.html" target="_blank" rel="noopener">🟠 मराठी</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/11/8th-maths-part-2-lba-fa-question-paper-generator-2026-27-marathi.html" target="_blank" rel="noopener">🔵 गणित भाग-2</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-8-science-lba-fa-question-papers.html" target="_blank" rel="noopener">🟢 विज्ञान</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/08/class-8-english-tl-lba-fa-question-paper-generator-smartguruji.html" target="_blank" rel="noopener">🟣 इंग्रजी (तृतीय भाषा)</a>
-      <a class="sgFA26Subject" href="https://smartguruji.in/2026/11/8th-social-science-part-2-lba-20-marks-question-paper-generator-2026-27-marathi.html" target="_blank" rel="noopener">🟤 समाज विज्ञान भाग-2</a>
-    </div>
-  </div>
-
-  <div class="sgFA26Footer">
-    <p>📚 शिक्षकांच्या सेवेत एक उपयुक्त डिजिटल व्यासपीठ!</p>
-    <a href="https://smartguruji.in/" target="_blank" rel="noopener">🌐 SmartGuruji.in</a>
-    <p>© SmartGuruji | Educational Tools</p>
+  <div id="sgfa26-footer">
+    <b>SmartGuruji.in</b><br>
+    शिक्षकांसाठी डिजिटल शैक्षणिक व्यासपीठ
+    <br>
+    <a href="https://smartguruji.in/" target="_blank">
+      🌐 SmartGuruji Website
+    </a>
+    <br>
+    <a href="https://whatsapp.com/channel/0029Vb6JDvS8V0tphe7TB12f" target="_blank">
+      📢 WhatsApp Channel Join करा
+    </a>
+    <br>
+    <a href="https://www.youtube.com/@SmartGuruji2025" target="_blank">
+      ▶ YouTube Subscribe करा
+    </a>
   </div>
 
 </div>
 
 <script>
-function sgFA26ToggleMenu(menuId, button) {
-  const allMenus = document.querySelectorAll(
-    '#sgFA2026Main .sgFA26Dropdown'
-  );
-  const allButtons = document.querySelectorAll(
-    '#sgFA2026Main .sgFA26Toggle'
-  );
-  const selectedMenu = document.getElementById(menuId);
-  const shouldOpen = !selectedMenu.classList.contains('sgFA26Open');
+(function(){
 
-  allMenus.forEach(function(menu) {
-    menu.classList.remove('sgFA26Open');
-  });
+"use strict";
 
-  allButtons.forEach(function(btn) {
-    btn.setAttribute('aria-expanded', 'false');
-    btn.innerHTML = btn.innerHTML.replace('▲','▼');
-  });
+const sgfa26Data = [
 
-  if (shouldOpen) {
-    selectedMenu.classList.add('sgFA26Open');
-    button.setAttribute('aria-expanded', 'true');
-    button.innerHTML = button.innerHTML.replace('▼','▲');
-  }
+{
+className:"इयत्ता 2री",
+subjects:[
+["मराठी (प्रथम भाषा)","https://smartguruji.in/2026/08/class-2-marathi-lba-fa-question-papers.html"],
+["परिसर अभ्यास (EVS)","https://smartguruji.in/2026/08/class-2-evs-lba-fa-question-papers.html"],
+["गणित","https://smartguruji.in/2026/08/class-2-maths-lba-fa-question-papers.html"],
+["इंग्रजी (द्वितीय भाषा)","https://smartguruji.in/2026/08/class-2-english-sl-lba-fa-question-papers.html"]
+]
+},
+
+{
+className:"इयत्ता 3री",
+subjects:[
+["मराठी","https://smartguruji.in/2026/08/class-3-marathi-lba-model-question-papers.html"],
+["परिसर अभ्यास (EVS)","https://smartguruji.in/2026/08/class-3-evs-fa-question-papers.html"],
+["गणित","https://smartguruji.in/2026/08/class-3-maths-lba-fa-question-paper.html"],
+["इंग्रजी (SL)","https://smartguruji.in/2026/08/class-3-lba-fa-question-papers.html"],
+["कन्नड (द्वितीय भाषा)","https://smartguruji.in/2026/12/class-3-kannada-second-language-lba-fa-question-paper-generator.html"]
+]
+},
+
+{
+className:"इयत्ता 4थी",
+subjects:[
+["मराठी","https://smartguruji.in/2026/08/class-4-marathi-lba-question-paper.html"],
+["इंग्रजी (द्वितीय भाषा)","https://smartguruji.in/2026/12/class-4-english-second-language-lba-fa-question-paper-generator.html"],
+["परिसर अभ्यास (EVS)","https://smartguruji.in/2026/08/class-4-evs-formative-assessment-question-paper.html"],
+["गणित","https://smartguruji.in/2026/08/class-4-maths-lba-fa-question-papers.html"],
+["कन्नड","https://smartguruji.in/2026/12/class-4-kannada-lba-fa-question-paper-generator-kali-kannada.html"]
+]
+},
+
+{
+className:"इयत्ता 5वी",
+subjects:[
+["मराठी","https://smartguruji.in/2026/08/class-5-marathi-lba-question-paper.html"],
+["इंग्रजी (द्वितीय भाषा)","https://smartguruji.in/2026/08/class-5-english-second-language-lba-fa-test-generator.html"],
+["गणित","https://smartguruji.in/2026/08/class-5-maths-lba-question-paper.html"],
+["परिसर अभ्यास (EVS)","https://smartguruji.in/2026/08/lba-question-paper-generator-5th-evs.html"],
+["कन्नड (Tili Kannada)","https://smartguruji.in/2026/12/class-5-second-language-kannada-tili-kannada-lba-fa-question-paper-generator.html"],
+["मराठी 5E पाठ टाचण जनरेटर","https://smartguruji.in/2026/11/class-5-marathi-my-marathi-5e-lesson-plan-generator.html"],
+["मराठी पाठ्यपुस्तक स्वाध्याय","https://smartguruji.in/2024/10/ktbs-class-5-marathi-textbook-solution-model-answers-part-2.html"],
+["इंग्रजी पाठ्यपुस्तक स्वाध्याय","https://smartguruji.in/2024/08/karnataka-class-5-english-second-language-textbook-solutions.html"]
+]
+},
+
+{
+className:"इयत्ता 6वी",
+subjects:[
+["मराठी","https://smartguruji.in/2026/08/class-6-lba-question-apaper-generator.html"],
+["इंग्रजी (तृतीय भाषा)","https://smartguruji.in/2026/12/class-6-english-third-language-lba-fa-question-paper-generator.html"],
+["गणित","https://smartguruji.in/2026/11/6th-maths-prakash-part-2-lba-20-marks-question-paper-generator-2026-27-marathi.html"],
+["विज्ञान","https://smartguruji.in/2026/08/class-6-science-lba-formative-assessment-question-paper.html"],
+["समाज विज्ञान","https://smartguruji.in/2026/09/class-6-ss-lba-question-paper.html"],
+["कन्नड (Tili Kannada)","https://smartguruji.in/2026/12/class-6-tili-kannada-second-language-lba-fa-question-paper-generator.html"],
+["गणित – प्रकरण 8 IMP नोट्स व MCQ","https://smartguruji.in/2026/12/class-6-maths-part-2-chapter-8-play-with-structure-imp-notes-mcq-marathi.html"],
+["मराठी 5E पाठ टाचण","https://smartguruji.in/2026/11/class-6-marathi-my-marathi-5e-lesson-plan-generator-2026-27-2.html"],
+["गणित पाठ्यपुस्तक स्वाध्याय","https://smartguruji.in/2026/05/class-6-ganit-prakash-textbook-solutions.html"]
+]
+},
+
+{
+className:"इयत्ता 7वी",
+subjects:[
+["मराठी","https://smartguruji.in/2026/08/class-7-marathi-lba-question-papers.html"],
+["विज्ञान","https://smartguruji.in/2026/08/class-7-science-lba-formative-assessment-questions-paper.html"],
+["गणित","https://smartguruji.in/2026/08/class-7-maths-lba-question-paper.html"],
+["इंग्रजी (तृतीय भाषा)","https://smartguruji.in/2026/12/class-7-english-third-language-lba-fa-question-paper-generator.html"],
+["समाज विज्ञान","https://smartguruji.in/2026/12/class-7-social-science-lba-fa-question-paper-generator-marathi.html"],
+["कन्नड (Tili Kannada)","https://smartguruji.in/2026/12/class-7-tili-kannada-lba-fa-question-paper-generator-pdf.html"]
+]
+},
+
+{
+className:"इयत्ता 8वी",
+subjects:[
+["मराठी","https://smartguruji.in/2026/08/class-8-marathi-lba-question-paper.html"],
+["गणित","https://smartguruji.in/2026/11/8th-maths-part-2-lba-fa-question-paper-generator-2026-27-marathi.html"],
+["विज्ञान","https://smartguruji.in/2026/08/class-8-science-lba-fa-question-papers.html"],
+["इंग्रजी (तृतीय भाषा)","https://smartguruji.in/2026/08/class-8-english-tl-lba-fa-question-paper-generator-smartguruji.html"],
+["समाज विज्ञान","https://smartguruji.in/2026/11/8th-social-science-part-2-lba-20-marks-question-paper-generator-2026-27-marathi.html"]
+]
 }
+
+];
+
+const sgfa26Container =
+document.getElementById("sgfa26-classes");
+
+sgfa26Data.forEach(function(item,index){
+
+  const card = document.createElement("div");
+  card.className = "sgfa26-class-card";
+  card.id = "sgfa26-card-" + (index+1);
+
+  const title = document.createElement("div");
+  title.className = "sgfa26-class-title";
+
+  const icon = document.createElement("span");
+  icon.className = "sgfa26-class-icon";
+  icon.textContent = "📘";
+
+  const titleText = document.createElement("span");
+  titleText.textContent =
+  item.className + " FA / LBA प्रश्नपत्रिका Tool";
+
+  title.appendChild(icon);
+  title.appendChild(titleText);
+
+  const select = document.createElement("select");
+  select.className = "sgfa26-select";
+  select.id = "sgfa26-subject-" + (index+1);
+
+  const defaultOption = document.createElement("option");
+  defaultOption.value = "";
+  defaultOption.textContent = "📚 विषय निवडा...";
+  select.appendChild(defaultOption);
+
+  item.subjects.forEach(function(subject){
+    const option = document.createElement("option");
+    option.value = subject[1];
+    option.textContent = subject[0];
+    select.appendChild(option);
+  });
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "sgfa26-open-btn";
+  button.textContent = "🚀 प्रश्नपत्रिका तयार करा";
+
+  button.addEventListener("click",function(){
+
+    if(!select.value){
+      alert("कृपया प्रथम विषय निवडा!");
+      select.focus();
+      return;
+    }
+
+    window.open(select.value,"_blank","noopener,noreferrer");
+  });
+
+  card.appendChild(title);
+  card.appendChild(select);
+  card.appendChild(button);
+
+  sgfa26Container.appendChild(card);
+
+});
+
+})();
 </script>
 
 </body>
